@@ -7,4 +7,5 @@ Bhavesh Koirala (CE)
 James Hill (CE)
 
 Software used: Altium Designer Student License
+
 Fabrication/Parts Services used: AdvancedPCB PCB Fabrication, Digikey
