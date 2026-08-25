@@ -9,3 +9,5 @@ James Hill (CE)
 Software used: Altium Designer Student License
 
 Fabrication/Parts Services used: AdvancedPCB PCB Fabrication, Digikey
+
+We do not recommend using our design as a reference. There are flaws. Especially the boot/reset system.
